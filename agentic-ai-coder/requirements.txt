@@ -1,0 +1,16 @@
+# Agentic AI Coder - Free Resources Only
+# Telegram Bot
+python-telegram-bot[jobqueue]==21.7
+httpx>=0.27.0
+
+# AI APIs - OpenAI-compatible (OpenRouter, Groq, etc.)
+openai>=1.40.0
+groq>=0.4.0
+
+# Async & utilities
+aiofiles>=24.1.0
+python-dotenv>=1.0.0
+
+# Hugging Face Inference (free tier)
+huggingface-hub>=0.23.0
+requests>=2.31.0
