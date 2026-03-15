@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  ai-coder:
+    build: .
+    container_name: telegram-ai-coder
+    restart: unless-stopped
+    volumes:
+      - workspace_data:/data
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - HF_API_KEY=${HF_API_KEY:-}
+      - NVIDIA_API_KEY=${NVIDIA_API_KEY:-}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY:-}
+      - TOGETHER_API_KEY=${TOGETHER_API_KEY:-}
+      - MISTRAL_API_KEY=${MISTRAL_API_KEY:-}
+      - WORKSPACE_ROOT=/data/workspace
+      - LOG_LEVEL=INFO
+
+volumes:
+  workspace_data:
